@@ -2,10 +2,11 @@
 
 ## step 1
 點加入，輸入名稱，選擇系統版本
-![image](https://user-images.githubusercontent.com/79043913/173222629-5381f07b-51db-402c-8a7f-2ffb1a801512.png)
+![image](https://user-images.githubusercontent.com/79043913/173222986-bb21514c-35e3-4be4-9bae-bdc467c4c55c.png)
 
 ## step 2
 記憶體選擇 1024
+
 ![image](https://user-images.githubusercontent.com/79043913/173222764-1a4ed5bb-969e-4304-bb29-c07a4d6f8763.png)
 
 ## step 3
@@ -19,6 +20,3 @@
 
 ## step 6
 ![image](https://user-images.githubusercontent.com/79043913/173222935-e8683b52-83e9-4a16-98be-c645ff71a210.png)
-
-## step 3
-## step 3
