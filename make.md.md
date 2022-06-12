@@ -2,6 +2,7 @@
 
 ## step 1
 點加入，輸入名稱，選擇系統版本
+
 ![image](https://user-images.githubusercontent.com/79043913/173222986-bb21514c-35e3-4be4-9bae-bdc467c4c55c.png)
 
 ## step 2
