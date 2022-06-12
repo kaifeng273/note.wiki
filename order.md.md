@@ -34,5 +34,4 @@ systemctl restart httpd
 ```
 ```
 ubuntu,service:
-ssh restart sshd:重起伺服器
-```
+ssh restart sshd```
