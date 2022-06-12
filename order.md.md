@@ -9,7 +9,8 @@ ls
 ```
 打開腳本程式，並編輯其內容
 ```
-gedit a.sh ```
+gedit a.sh
+```
 篩選:
 ```
 linux:grep
