@@ -23,5 +23,12 @@ shutdown -h(halt)
 重新啟動:
 reboot
 shutdown -r(reboot)
-
+```
+```
+centos7 :
+systemctl restart httpd :重起伺服器
+```
+```
+ubuntu,service:
+ssh restart sshd:重起伺服器
 ```
