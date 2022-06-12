@@ -36,21 +36,27 @@
 ![image](https://user-images.githubusercontent.com/79043913/173223131-127f2a5d-7cf3-4a59-b315-7bfb2a44e7cf.png)
 
 ## step 8
+設定語言
 
 ![image](https://user-images.githubusercontent.com/79043913/173223320-447f37b9-ca39-4a56-b9e0-a3e9e960aa60.png)
 
 ## step 9
+設定時間及地區
 
 ![image](https://user-images.githubusercontent.com/79043913/173223354-3c699908-afb3-40e0-8c6e-c657885a732c.png)
 
 ## step 10
+INSTALLATION DESTATION 勾選Local Standard Disks
+
 
 ![image](https://user-images.githubusercontent.com/79043913/173223392-78ac0cdc-3460-4c5a-8365-f181ebf8985c.png)
 
 ## step 11
+SOFTWARE SELECTION
 
 ![image](https://user-images.githubusercontent.com/79043913/173223654-9b349b0e-5341-4d4f-a739-dbe9e860fc0a.png)
 
 ## step 12
+設置自己的ROOT PASWORD(超級使用者時要用) 和 USER CREATION(登入時使用)
 
 ![image](https://user-images.githubusercontent.com/79043913/173223730-ed5af890-561b-4d45-b204-ca6143f2fffc.png)
