@@ -29,3 +29,28 @@
 調整檔案位置和大小
 
 ![image](https://user-images.githubusercontent.com/79043913/173222935-e8683b52-83e9-4a16-98be-c645ff71a210.png)
+
+## step 7
+開啟設定，加入iso檔
+
+![image](https://user-images.githubusercontent.com/79043913/173223131-127f2a5d-7cf3-4a59-b315-7bfb2a44e7cf.png)
+
+## step 8
+
+![image](https://user-images.githubusercontent.com/79043913/173223320-447f37b9-ca39-4a56-b9e0-a3e9e960aa60.png)
+
+## step 9
+
+![image](https://user-images.githubusercontent.com/79043913/173223354-3c699908-afb3-40e0-8c6e-c657885a732c.png)
+
+## step 10
+
+![image](https://user-images.githubusercontent.com/79043913/173223392-78ac0cdc-3460-4c5a-8365-f181ebf8985c.png)
+
+## step 11
+
+![image](https://user-images.githubusercontent.com/79043913/173223654-9b349b0e-5341-4d4f-a739-dbe9e860fc0a.png)
+
+## step 12
+
+![image](https://user-images.githubusercontent.com/79043913/173223730-ed5af890-561b-4d45-b204-ca6143f2fffc.png)
